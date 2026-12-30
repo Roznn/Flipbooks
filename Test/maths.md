@@ -27,34 +27,15 @@ $$
 
 ## mermaid
 
+mermaid diagram dont work
+
 ```mermaid
----
-title: "Image data augmentation."
----
 flowchart TD
-Image["Image Data Augmentation"] --> Basic["Basic Image 
-Manipulations"]
-Image --> DL["Deep Learning 
-Approaches"]
-Basic --> Kernel["Kernel 
-filters"]
-Basic --> Geometric["Geometric 
-Transformations"]
-Basic --> Random["Random 
-Erasing"]
-Basic --> Color["Color Space 
-Transformation"]
-Basic --> Mixing["Mixing 
-Images"]
-DL --> AdvTraining["Adversarial 
-Training"]
-DL --> Neural["Neural
-Style Transfer"]
-DL --> GAN["Generative 
-models"]
-
+    A[Start] --> B{Is the task complete?}
+    B -->|Yes| C[Finish]
+    B -->|No| D[Continue working]
+    D --> B
 ```
-
 
 ## background image
 
