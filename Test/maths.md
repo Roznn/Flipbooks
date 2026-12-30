@@ -25,6 +25,7 @@ $$
 
 --- 
 
+## mermaid
 
 ```mermaid
 ---
