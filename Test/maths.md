@@ -23,6 +23,12 @@ $$
 ![h:40%](https://roznn.github.io/research/AI.jpg)
 
 
+---
+## background image
+
+
+![bg](https://roznn.github.io/research/AI.jpg)
+
 --- 
 
 ## mermaid
@@ -37,8 +43,4 @@ flowchart TD
     D --> B
 ```
 
-## background image
-
-
-![bg](https://roznn.github.io/research/AI.jpg)
-
+---
