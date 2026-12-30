@@ -20,7 +20,13 @@ $$
 
 ## testing image
 
-![](https://roznn.github.io/research/AI.jpg=x300)
+![h:40%](https://roznn.github.io/research/AI.jpg)
 
 
 --- 
+
+## background image
+
+
+![bg](https://roznn.github.io/research/AI.jpg)
+
