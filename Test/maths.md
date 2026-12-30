@@ -1,6 +1,5 @@
 ---
 maths: true
-style: p{color:red}
 ---
 
 # 📖 Flipbook
