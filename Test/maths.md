@@ -2,7 +2,7 @@
 maths: true
 ---
 
-# 📖 Flipbook
+# 📖 Flipbook Test
 
 testing flipbook functionalities: this file should be visible [here](https://flipbook.forge.apps.education.fr/?page=2#https://github.com/Roznn/Flipbooks/blob/main/Test/maths.md).
 
