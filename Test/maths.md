@@ -5,9 +5,7 @@ style: p{color:red}
 
 # 📖 Flipbook
 
-testing flipbook functionalities: this file should be visible
-
-<https://flipbook.forge.apps.education.fr/?page=2#https://github.com/Roznn/Flipbooks/blob/main/Test/maths.md>
+testing flipbook functionalities: this file should be visible [here](https://flipbook.forge.apps.education.fr/?page=2#https://github.com/Roznn/Flipbooks/blob/main/Test/maths.md).
 
 
 ---
