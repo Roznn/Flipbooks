@@ -12,6 +12,7 @@ testing flipbook functionalities: this file should be visible [here](https://fli
 
 ## testing math
 
+A simple function: 
 $$
 Id(x)=x
 $$
@@ -20,4 +21,7 @@ $$
 
 ## testing image
 
-`![](https://roznn.github.io/research/AI.jpg=x300)`
+![](https://roznn.github.io/research/AI.jpg=x300)
+
+
+--- 
