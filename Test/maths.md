@@ -11,6 +11,7 @@ testing flipbook functionalities: this file should be visible
 
 
 ---
+
 ## testing math
 
 $$
@@ -18,6 +19,7 @@ Id(x)=x
 $$
 
 --- 
+
 ## testing image
 
 `![](https://roznn.github.io/research/AI.jpg=x300)`
