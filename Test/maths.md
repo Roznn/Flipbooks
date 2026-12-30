@@ -3,13 +3,21 @@ maths: true
 style: p{color:red}
 ---
 
-# testing math
+# 📖 Flipbook
+
+testing flipbook functionalities: this file should be visible
+
+<https://flipbook.forge.apps.education.fr/?page=2#https://github.com/Roznn/Flipbooks/blob/main/Test/maths.md>
+
+
+---
+## testing math
 
 $$
 Id(x)=x
 $$
 
 --- 
-# testing image
+## testing image
 
 `![](https://roznn.github.io/research/AI.jpg=x300)`
