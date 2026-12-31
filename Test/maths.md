@@ -1,5 +1,8 @@
 ---
 maths: true
+mermaid:
+  enable: true
+  theme: default
 ---
 
 # 📖 Flipbook Test
