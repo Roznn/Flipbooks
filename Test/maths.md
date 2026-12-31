@@ -16,6 +16,15 @@ $$
 Id(x)=x
 $$
 
+---
+
+## testing math
+
+A simple function with colour: 
+$$
+Id(x)=\color{red}{x}
+$$
+
 --- 
 
 ## testing image
